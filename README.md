@@ -1,152 +1,287 @@
-# BlogMan
+# 📝 Blog Platform with Comments
 
+A full-stack blogging platform built using the MERN Stack (MongoDB, Express.js, React.js, Node.js). The platform allows users to create, publish, edit, and manage blog posts while interacting through comments and discussions.
 
-## About
+---
 
-"Publish your words in your way! Whether you'd like to share your knowledge, experiences or the latest news, publish your own articles in a unique and smart way"
+## 🚀 Overview
 
-BlogMan is a new social blogging platform where anybody can share their views and read other's opinion related to any topic. It is a way to connect with people and to know how the world is thinking.
-BlogMan is created using the MongoDB, Express, React and NodeJS (MERN Stack).
+This project provides a modern blogging experience where users can share ideas, knowledge, and experiences through articles. Readers can engage with content by commenting and interacting with blog posts.
 
-## Built With
+The platform is designed to offer an intuitive user experience with secure authentication, content management, and database integration.
 
-MongoDB - Database<br />
-Express - NodeJS Framework<br />
-React - Frontend<br />
-NodeJS - Backend<br />
-CKEditor - Creating blogs<br />
+---
 
-## Build Setup
+## ✨ Features
 
-In the project directory `BlogMan/front-end`, run this command to install dependencies:
+### User Authentication
+- User Registration
+- Secure Login & Logout
+- JWT Authentication
+- Protected Routes
 
-### `npm install`
+### Blog Management
+- Create Blog Posts
+- Edit Blog Posts
+- Delete Blog Posts
+- View Published Articles
+- Rich Text Editor Support
 
-In order to run the application:
+### Comments & Interaction
+- Add Comments
+- View Comments
+- User Discussions
+- Community Engagement
 
-### `npm start`
+### Additional Features
+- Responsive Design
+- User Profiles
+- RESTful API Integration
+- MongoDB Database Support
 
-Runs the app in the development mode.<br />
+---
 
-Open [http://localhost:5000](http://localhost:5000) to view it in the browser.
+## 🛠️ Tech Stack
 
-The page will reload automatically if you make edits.<br />
-You will also see any lint errors in the console.
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-### `npm test`
+### Backend
+- Node.js
+- Express.js
 
-Launches the test runner in the interactive watch mode.<br />
+### Database
+- MongoDB Atlas
+- Mongoose
 
-### `npm run build`
+### Other Tools
+- JWT Authentication
+- CKEditor
+- Docker Support
 
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.<br />
+## 📂 Project Structure
 
-## MongoDB Connection (Database)
-
-Open "back-end/.env" to setup MongoDB environment and add your MongoDB URI, local or Atlas, client-id, client-secret and Youtube API key.<br />
-Console will display "Mongoose connected" if there are no issues with the connection.
-If there is any pertaining issue, console displays "Mongoose connection failed".<br />
-
-## Running the entire app on docker
-
- - The docker files have been written for both the frontend and backend(inside the respective folders)
- - Make sure you have `docker` and `docker-compose` installed on your system.
- - Go to the root directory of the project.
- - Run `docker-compose up --build`.
- - This will build the individual docker images from within the respective folders and create the containers.
- - The `docker-compose` file acts as a manager, for the individual docker files. It decides and configures things like which container runs on which port, the names of the containers and even the starting order of the docker containers.
- - We use docker containers to run/develop our apps because they are light weight and while using docker containers, we don't need to have the respective tech-stack(like, npm, angular-cli, react-cli) locally installed on our system. This gives developers the ability to continue to develop projects irrespective of the platforms they are working on.
- - **NOTE**: The MongoDB database for this project is running and maintained on Mongo Atlas as of now. Since multiple people have contributed to this project, before starting the apps, make sure the required API Keys are in-place(because some API keys are defined inside the respective folders - for both frontend and backend, and not through docker environment variables), otherwise there may be some weird errors.
- - Should you run into some error, please refer the official documentation [here](https://docs.docker.com/)
-
-### Prerequisites to contribute
-
-- Basic knowledge of programming
-- Ability to use Git and Github
-- Working knowledge of Flutter is preferable
-- UI/UX skills are appreciable but not mandatory
-
-### Contributing
-
-## How to contribute:
-
-![GSSOC'20](https://img.shields.io/badge/GSSOC-20-orange?style=for-the-badge)
-
-**1.** Fork [this](https://github.com/adavijit/BlogMan) repository.
-
-**2.** Clone the forked repository.
-
-```terminal
-git clone https://github.com/<your-github-username>/BlogMan
+```bash
+Blog-Platform-With-Comments/
+│
+├── front-end/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   └── App.js
+│
+├── back-end/
+│   ├── src/
+│   │   ├── controllers/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── middlewares/
+│   │   └── services/
+│   │
+│   ├── public/
+│   └── server.js
+│
+└── README.md
 ```
 
-**3.** Navigate to the project directory.
+---
 
-```terminal
-cd girlscript_app
+## ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/Lekya1511/Blog-Platform-With-Comments.git
+
+cd Blog-Platform-With-Comments
 ```
 
-**4.** Create a new branch.
+---
 
-```terminal
-git checkout -b <your_branch_name>
+## Backend Setup
+
+```bash
+cd back-end
+npm install
 ```
 
-**5.** Make changes in source code.
+Create a `.env` file:
 
-**6.** Commit your changes.
+```env
+PORT=5000
 
-```terminal
-  git add .
-  git commit -m "<your_commit_message>"
+MONGO_URI=your_mongodb_connection_string
+
+JWT_SECRET=your_secret_key
+
+CLIENT_URL=http://localhost:3000
 ```
 
-**7.** Push your local branch to the remote repository.
+Start Backend Server:
 
-```terminal
-git push -u origin <your_branch_name>
+```bash
+npm start
 ```
 
-**8.** Create a Pull Request!
+---
 
-**Congratulations!** Sit and relax, you've made your contribution to [BlogMan](https://github.com/adavijit/BlogMan) project.
+## Frontend Setup
 
-## Contribution Guidelines
+```bash
+cd front-end
 
-- Write clear meaningful git commit messages (Do read [this](http://chris.beams.io/posts/git-commit/)).
+npm install
 
-- Make sure your PR's description contains GitHub's special keyword references that automatically close the related issue when the PR is merged. (Check [this](https://github.com/blog/1506-closing-issues-via-pull-requests) for more info)
+npm start
+```
 
-- When you make very very minor changes to a PR of yours (like for example fixing a text in button, minor changes requested by reviewers) make sure you squash your commits afterward so that you don't have an absurd number of commits for a very small fix. (Learn how to squash at [here](https://davidwalsh.name/squash-commits-git))
+Application runs on:
 
-- When you're submitting a PR for a UI-related issue, it would be really awesome if you add a screenshot of your change or a link to a deployment where it can be tested out along with your PR. It makes it very easy for the reviewers and you'll also get reviews quicker.
+```text
+Frontend: http://localhost:3000
 
-- Please follow the [PR Template](https://github.com/vinitshahdeo/Water-Monitoring-System/blob/master/.github/PULL_REQUEST_TEMPLATE.md) to create the PR.
+Backend: http://localhost:5000
+```
 
-- Always create PR to `develop` branch.
+---
 
-- Please read our [Code of Conduct](./CODE_OF_CONDUCT.md).
+## 📡 API Features
 
-## Guidelines while working on API
+### Authentication
 
-We have layed out some guidelines for error handling on the backend. Kindly read and implement it when you're working on any API.
+```http
+POST /api/users/register
 
-https://github.com/adavijit/BlogMan/pull/96#issue-384383423
+POST /api/users/login
+```
 
-## Owner
+### Blogs
 
-[Avijit Das](https://github.com/adavijit)<br />
+```http
+GET    /api/blogs
 
-## Mentors
+POST   /api/blogs
 
-[Avijit Das](https://github.com/adavijit)<br />
-[Rajat Upadhyay](https://github.com/rajatmw1999)<br />
-[Pratham Dogra](https://github.com/PrathamDogra)<br />
-[Ayushi](https://github.com/ayushi59)
-[Sanjeev Kumar](https://github.com/drcoolsanjeev)
+PUT    /api/blogs/:id
 
-Keep Contributing !!
-We love your input !!
+DELETE /api/blogs/:id
+```
+
+### Comments
+
+```http
+GET    /api/comments
+
+POST   /api/comments
+
+DELETE /api/comments/:id
+```
+
+---
+
+## 🗄️ Database Collections
+
+### Users
+
+```javascript
+{
+  name,
+  email,
+  password
+}
+```
+
+### Blogs
+
+```javascript
+{
+  title,
+  content,
+  author,
+  category,
+  createdAt
+}
+```
+
+### Comments
+
+```javascript
+{
+  blogId,
+  userId,
+  comment,
+  createdAt
+}
+```
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+- Home Page
+- Login Page
+- Registration Page
+- Blog Editor
+- Blog Details Page
+- Comments Section
+- User Dashboard
+
+---
+
+## 🎯 Future Enhancements
+
+- Blog Categories
+- Like & Share Functionality
+- Rich Media Uploads
+- Dark Mode
+- Email Notifications
+- Bookmark Articles
+- AI Content Suggestions
+
+---
+
+## 🌐 Deployment
+
+### Frontend
+Vercel
+
+### Backend
+Render
+
+### Database
+MongoDB Atlas
+
+---
+
+## 👨‍💻 Author
+
+### Lekya Dosakayala
+
+**B.Tech – Computer Science and Engineering**
+
+GitHub: https://github.com/Lekya1511
+
+LinkedIn: https://www.linkedin.com/in/lekya-dosakayala-b252b0320/
+
+Email: lekyadosakayala@gmail.com
+
+---
+
+## 📄 License
+
+This project is intended for educational, internship, portfolio, and learning purposes.
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a star on GitHub.
